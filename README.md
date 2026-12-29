@@ -1,4 +1,4 @@
-<h1>Hi, I'm Dakota! <br/><a href="https://github.com/KidKoda3">IT Workplace Engineer at CAS - Bachelor of Science in Cybersecurity - IAM & Cloud Engineer</a>, <a href="https://www.linkedin.com/in/dakotavanhoose/">Cybersecurity Professional</a>, </a></h1>
+<h1>Hi, I'm Dakota! <br/><a href="https://github.com/KidKoda3">IT Workplace Engineer at CAS - Bachelor of Science in Cybersecurity - IAM & Cloud Engineer</a>, <a href="https://www.linkedin.com/in/dakotavanhoose/"></a>, </a></h1>
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
